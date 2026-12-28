@@ -1,0 +1,13 @@
+{% set t=j.totals %}
+<details><summary>账目与凭证 · {{t.unverified}} 项待核</summary>
+<p>已核实付 {{t.cost}} 分 · 经营收入 {{t.income}} 分 · 资助前净额 {{t.net}} 分 · 含资助 {{t.with_grant}} 分</p>
+<p>免费额度 {{t.free}} 分 · 估算 {{t.estimate}} 分 · 含估算单餐成本 {{'待结账' if t.per_meal is none else t.per_meal|string+' 分'}}</p>
+{% if t.over_budget %}<b>已超预算，核对支出并停止新增安排。</b>{% endif %}
+{% for row in j.rows %}<p>#{{row.id}} {{row.party}} · {{kinds[row.kind]}} {{row.category}} {{row.amount}} 分 · {{row.quantity}} {{row.unit}} · {{row.proof}} · {{'已核' if row.checked_by else '待核'}} {% if row.original %}冲销 #{{row.original}}{% endif %}</p>
+{% if reviewer and not row.checked_by %}{% call form('check',j.id) %}<input type="hidden" name="ref" value="{{row.id}}">{{f('proof','独立复核依据')}}<button>核实 #{{row.id}}</button>{% endcall %}{% endif %}{% endfor %}
+{% if shop %}
+{% call form('entry',j.id) %}<label>承担方<select name="party">{% for p in parties %}<option>{{p}}</option>{% endfor %}</select></label><label>类型<select name="kind">{% for k,v in kinds.items() %}<option value="{{k}}">{{v}}</option>{% endfor %}</select></label>
+<label>成本类别（零成本也需凭证）<select name="category">{% for c in costs %}<option>{{c}}</option>{% endfor %}<option>其他</option></select></label><div class="pair">{{f('quantity','数量','number')}}{{f('unit','单位（克、瓦时等）','text',16)}}</div>{{f('amount','总金额（分），待核缺值填 0','number')}}{{f('proof','来源、凭证行号及费用说明')}}<button>追加账目</button>{% endcall %}
+{% call form('reverse',j.id) %}{{f('ref','原账目编号','number')}}{{f('proof','冲销依据')}}<button>发起冲销</button>{% endcall %}
+{% elif s=='delivered' %}{{submit(j,'settle','确认单餐完整成本','核对 AI、人工、食材、物流、设备和所有缺项后的结账凭证')}}{% endif %}
+<a href="/export/{{j.id}}" download="order-{{j.id}}.json">导出本单私有对账记录 ↓</a></details>

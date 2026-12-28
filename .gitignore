@@ -1,0 +1,12 @@
+.superpowers/
+instance/
+*.db*
+.venv/
+.env*
+*.log
+*.bak
+dist/
+__pycache__/
+.ruff_cache/
+docs/superpowers/
+private/

@@ -1,0 +1,28 @@
+"""Export the reviewed source files only. Never sweep the working directory."""
+
+import hashlib
+from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile
+
+ROOT = Path(__file__).resolve().parent
+PUBLIC = """.gitignore LICENSE README.md CHARTER.md CHARTER.md.ots
+app.py inference.py schema.sql requirements.txt release.py test_app.py test_release.py
+static/style.css templates/index.html templates/ledger.html docs/agreements.md docs/outreach.md""".split()
+
+
+def package(destination):
+    with ZipFile(destination, "x", ZIP_DEFLATED) as archive:
+        manifest = []
+        for name in PUBLIC:
+            path = ROOT / name
+            if path.resolve() != path:
+                raise ValueError(f"Unexpected symlink: {name}")
+            data = path.read_bytes()
+            archive.writestr(name, data)
+            manifest.append(f"{hashlib.sha256(data).hexdigest()}  {name}\n")
+        archive.writestr("SHA256SUMS", "".join(manifest))
+
+
+if __name__ == "__main__":
+    (ROOT / "dist").mkdir(exist_ok=True)
+    package(ROOT / "dist" / "ai-commons-v0.1.zip")

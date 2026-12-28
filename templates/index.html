@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Commons · 共同餐桌</title><link rel="stylesheet" href="/static/style.css"></head>
+{% macro form(action,key=0) -%}
+<form method="post" action="/act/{{action}}"><input type="hidden" name="csrf" value="{{session.csrf}}"><input type="hidden" name="job" value="{{key}}">{{caller()}}</form>
+{%- endmacro %}
+{% macro f(name,label,type='text',max=800) %}<label>{{label}}<input required name="{{name}}" type="{{type}}" {% if type=='number' %}min="0" step="1" inputmode="numeric"{% else %}maxlength="{{max}}"{% endif %}></label>{% endmacro %}
+{% macro submit(j,action,label,hint='凭证编号和说明') %}{% call form(action,j.id) %}{{f('proof',hint)}}<button>{{label}}</button>{% endcall %}{% endmacro %}
+{% macro stats() %}<div class="pair">{{f('prepared','备餐份数','number')}}{{f('sold','售出份数','number')}}{{f('waste','报废份数','number')}}{{f('missing','未满足份数','number')}}</div>{% endmacro %}
+{% set states={'draft':'待核实','open':'可接单','reserved':'已预留','submitted':'待验收','rejected':'可申诉','review':'独立复核','overdue':'复核超时','closed':'已关闭','owed':'待供餐','ready':'可领取','replace':'待同意补领','consented':'已同意补领','delivered':'已核销'} %}
+<body><header><strong><i>✳</i> AI Commons</strong><a href="/rules">试行章程 ↗</a></header><main>
+{% if not u %}
+<section class="intro"><small>共同餐桌　/　社区试点 01</small><h1>让一次贡献，<br>换来一顿<span>热饭。</span></h1><p>用手机复核餐厅的备餐建议。先看清任务和供餐承诺，验收通过后到店领餐。</p><p>免费入会 · 自愿参与 · 现场核销</p></section>
+<section class="card"><h2>会员入口</h2>{% for action in ['login','join'] %}<details {% if loop.first %}open{% endif %}><summary>{{'已有账号' if loop.first else '免费加入'}}</summary>{% call form(action) %}
+<label>昵称<input name="name" autocomplete="username" required minlength="2" maxlength="32" placeholder="2 至 32 个字，不含空格"></label>
+<label>口令<input name="password" type="password" autocomplete="{{'new-password' if action=='join' else 'current-password'}}" minlength="12" maxlength="128" required placeholder="至少 12 位"></label>
+{% if action=='join' %}<label><input type="checkbox" required name="consent" value="yes"> 我已成年，同意试行章程。注册仅创建本地账号，接单前需线下核验。</label>{% endif %}
+<button>{{'创建免费账号' if action=='join' else '登录'}}</button>{% endcall %}</details>{% endfor %}</section>
+{% else %}
+<aside><small>共同餐桌　/　我的账户</small><h2>{{u.name}}</h2><p>{{{'shop':'商家','member':'会员','review':'独立复核员'}[u.role]}} · {{'已退出，保留履约权' if not u.active else u.agreement or '等待线下核验'}}</p>
+{% if u.active %}<details><summary>登记可用资源</summary>{% call form('resource') %}<label>技能、设备或可用时间<textarea name="resources" maxlength="400">{{u.resources}}</textarea></label><p>仅登记意向，不启用设备。清空后保存可撤回。</p><button>保存</button>{% endcall %}</details>
+{% if u.role=='shop' %}<details><summary>新建一餐任务</summary>{% call form('create') %}{{f('title','固定菜名（用于关联上一轮）','text',80)}}{{f('terms','公开任务、交付期限、验收标准、餐品过敏原及自提时段地点')}}{{f('agreement','已签 B 协议编号')}}{{f('slot','统一餐位号（供餐批次与份序号）','text',80)}}{{f('backup','备用履约凭证与责任方')}}{{f('reviewer','独立复核员昵称')}}{{f('budget','实付预算上限（分）','number')}}<button>送交核实</button>{% endcall %}</details>{% endif %}
+<details><summary>退出会员</summary>{% call form('exit') %}<p>停止接单，清除资源意向，保留履约和申诉。此操作无法自助撤销。</p><button>确认退出会员</button>{% endcall %}</details>{% endif %}
+{% call form('logout') %}<button class="light">退出登录</button>{% endcall %}</aside>
+<section><h1>任务与履约</h1>
+{% for j in jobs %}{% set shop=u.name==j.shop %}{% set reviewer=u.name==j.reviewer %}{% set worker=u.name==j.worker %}{% set s=j.state %}
+<article class="card"><small>#{{j.id}}　·　{{states[s]}}</small><h2>{{j.title}}</h2><p>{{j.terms}}</p>
+{% if j.staff %}<p>协议 {{j.agreement}} · 餐位 {{j.slot}} · 备用 {{j.backup}} · 复核 {{j.reviewer}} · 贡献者 {{j.worker or '未接单'}} · 预算 {{j.budget}} 分</p>{% endif %}
+{% if j.forecast %}{% if worker or j.staff %}<p>{{j.figures.day}} 备餐 {{j.figures.prepared}} · 售出 {{j.figures.sold}} · 报废 {{j.figures.waste}} · 缺货 {{j.figures.missing}} · 原计划 {{j.figures.plan}}</p>{% endif %}<p>AI 建议 {{j.forecast.portions}} 份 · 上次已知需求 {{j.forecast.baseline}} 份</p>{% if j.forecast.warning %}<b>建议偏离需求，请重点检查，禁止自动采购。</b>{% endif %}{% endif %}
+{% if s=='draft' and not j.forecast %}<p>等待有效的本地 AI 建议。商家可核对输入、模型服务和调用记录后重试。</p>{% endif %}{% if reviewer and s=='draft' and j.forecast %}{{submit(j,'approve','批准发布','确认供餐、签约、人员独立与备用保障的凭证')}}{% endif %}
+{% if shop and s in ('draft','open') %}{% if not j.forecast %}<details><summary>运行本地 AI 备餐建议</summary>{% call form('predict',j.id) %}{{f('day','历史营业日','date')}}{{stats()}}{{f('price','每份采购成本（分）','number')}}{{f('plan','原计划份数','number')}}{{f('proof','授权和原始日报索引')}}<button>提交匿名数字给本地模型</button>{% endcall %}</details>{% endif %}{{submit(j,'cancel','撤销任务','撤销原因')}}{% endif %}
+{% if s=='open' and not j.staff and u.agreement and u.active %}{{submit(j,'take','确认接单并预留一餐','已签 C 协议唯一凭证号')}}{% endif %}
+{% if worker and s=='reserved' %}{{submit(j,'submit','提交复核成果','核对意见和交付凭证')}}{% endif %}
+{% if reviewer and s=='reserved' %}{{submit(j,'cancel','确认双方解约','双方解约和已完成部分结算凭证')}}{% endif %}
+{% if (shop and s=='submitted') or (reviewer and s in ('review','overdue')) %}{{submit(j,'accept','验收通过')}}{{submit(j,'reject','拒收','逐项说明原因及证据')}}{% endif %}
+{% if worker and s=='rejected' %}{{submit(j,'appeal','7 天内提交申诉','理由和补充证据')}}{% endif %}
+{% if worker and s=='replace' %}{{submit(j,'consent','同意按约补领','确认替代餐、地点和时间')}}{% endif %}{% if shop and s in ('owed','consented') %}{{submit(j,'stock','确认实物入库','实物入库唯一凭证号')}}{% endif %}
+{% if shop and s=='ready' %}{{submit(j,'deliver','确认交付并核销','领取人当面出示的领取码')}}{% endif %}
+{% if shop and s in ('ready','owed') %}{{submit(j,'loss','登记缺货或报废，转待补领','损失及补救方案')}}{% endif %}
+{% if worker and s=='ready' %}<p>确认收到合格餐食再向现场人员出示</p><strong class="code">{{j.code}}</strong>{% endif %}
+{% if shop and j.forecast and s not in ('draft','open','reserved','closed') %}
+{% if not j.decision %}{% call form('decide',j.id) %}{{f('actual','最终决定备餐份数','number')}}{{f('proof','采纳或拒绝的依据')}}<button>记录人工决定</button>{% endcall %}
+{% elif not j.outcome %}{% call form('outcome',j.id) %}{{stats()}}{{f('proof','实际营业日与盘点凭证')}}<button>记录实际结果，供下一轮参考</button>{% endcall %}
+{% else %}<p>建议与观察需求差额 {{j.outcome.error}} 份</p>{% endif %}{% endif %}
+{% if j.staff %}{% include 'ledger.html' %}{% endif %}
+{% if j.events %}<details><summary>查看履约记录（北京时间）</summary>{% for when,a,detail in j.events %}<p>{{when}} · {{a}} <br>{{detail}}</p>{% endfor %}</details>{% endif %}
+</article>{% else %}<article class="card"><h2>暂时没有任务</h2><p>只有核实过供餐承诺的任务才会在这里开放。你可以先登记资源意向。</p></article>{% endfor %}</section>{% endif %}</main></body></html>
