@@ -38,7 +38,15 @@ class Distribution(unittest.TestCase):
                 ):
                     self.assertIn(item, names)
                     self.assertIn(item, arc.read("README.md").decode())
-                self.assertNotIn(b"127.0.0.1", arc.read("README.md"))
+                english = arc.read("README.md").decode()
+                chinese = arc.read("README.zh-CN.md").decode()
+                self.assertTrue(english.startswith("# AI Commons\n"))
+                self.assertNotIn("## English", english)
+                self.assertIn("[简体中文](README.zh-CN.md)", english)
+                self.assertIn("[English](README.md)", chinese)
+                self.assertIn("docs/media/distribution-system.mp4", chinese)
+                self.assertNotIn("127.0.0.1", english)
+                self.assertNotIn("127.0.0.1", chinese)
                 for line in arc.read("SHA256SUMS").decode().splitlines():
                     digest, name = line.split("  ")
                     self.assertEqual(hashlib.sha256(arc.read(name)).hexdigest(), digest)
