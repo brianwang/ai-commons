@@ -6,17 +6,15 @@
 
 This is a long-term design, not a claim that we have solved scarcity or built a working allocation network. Today, we have a local software prototype and a proposed governance model. The first field test is deliberately small: trace one batch of greens and see whether an accepted contribution can be fulfilled as agreed.
 
-![AI Commons system map: verified contributions and shared resources support human-supervised production; actual output and costs enter the books; essential goods follow a needs-based provision path, while contributions earn only pre-agreed rewards. Governance, audit and record verification cross the full cycle. Dashed boxes mark long-term plans.](docs/media/commons-distribution.png)
-
-*Diagram labels are in Simplified Chinese; the mechanism is explained in English below.*
+![AI Commons system map: verified contributions and shared resources support human-supervised production; actual output and costs enter the books; essential goods follow a needs-based provision path, while contributions earn only pre-agreed rewards. Governance, audit and record verification cross the full cycle. Dashed boxes mark long-term plans.](docs/media/commons-distribution.en.png)
 
 *The model distinguishes needs-based provision of essential goods from agreed rewards for contributions. It does not promise cash, housing or healthcare. Those require separate institutions and funding. Core production, needs, costs, obligations and allocations would have to be verified in the real world. The dashed modules—including aquaponics, robotics and cross-community production—are plans, not existing capacity.*
 
 ## System mechanism demo · 24 seconds
 
-![Bilingual system demo: hunger, poverty and allocation; shared resources; AI-assisted production under human control; auditable accounts; two distinct paths for needs-based provision and agreed contribution rewards; governance and reinvestment. Dashed elements are plans, not existing capacity.](docs/media/distribution-system.gif)
+![English system demo: hunger, poverty and allocation; shared resources; AI-assisted production under human control; auditable accounts; two distinct paths for needs-based provision and agreed contribution rewards; governance and reinvestment. This is a proposed mechanism, not an operating network.](docs/media/distribution-system.en.gif)
 
-[Watch the 24-second system demo](docs/media/distribution-system.mp4) · [Editable system map](docs/media/commons-distribution.svg)
+[Watch the 24-second system demo](docs/media/distribution-system.en.mp4) · [Editable system map](docs/media/commons-distribution.en.svg)
 
 *This animation explains a proposed mechanism; it is not a feature walkthrough. The current prototype handles a single meal task, fulfillment and cost records. Scaled production and a needs-based allocation network remain unbuilt.*
 
@@ -57,9 +55,7 @@ The byte-level digest of Charter v0.1 has an OpenTimestamps proof associated wit
 
 ## Current software prototype: one meal task
 
-![Working prototype screens showing a sample meal task with test data. This is a software demo, not a record of a completed food delivery.](docs/media/one-meal.gif)
-
-[Watch the 20-second prototype video](docs/media/one-meal.mp4). The screenshots and video use test data. We have not completed a field delivery or established food savings.
+[See the prototype walkthrough in the operations manual](docs/operations.md#当前软件原型录像). The original recording shows the Chinese-language UI with test data. We have not completed a field delivery or established food savings.
 
 ## Longer-term design
 

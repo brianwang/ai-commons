@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1600 1760" role="img" aria-labelledby="title desc">
+<title id="title">AI Commons: Shared production and distribution</title>
+<desc id="desc">A proposed response to hunger, poverty and unequal distribution, with shared resources, production, accounting, two allocation paths, and community oversight.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2L10 6L2 10" fill="none" stroke="#44665F" stroke-width="1.8" /></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#193E36}.title{font-size:46px;font-weight:700}.sub{font-size:23px}.section{font-size:27px;font-weight:700}.head{font-size:26px;font-weight:700}.body{font-size:21px}.small{font-size:18px}.label{font-size:19px;font-weight:700}.box{fill:#FCFDF8;stroke:#96B4A5;stroke-width:1.6;rx:16}.plain{fill:#FCFDF8;stroke:#CBD9CD;stroke-width:1.2;rx:16}.future{fill:#FFFFFF;stroke:#809890;stroke-width:1.7;stroke-dasharray:7 5;rx:16}.green{fill:#DCEBDD;stroke:#79A68B;stroke-width:1.5;rx:15}.amber{fill:#F5EAD4;stroke:#B79A61;stroke-width:1.5;rx:15}.ink{fill:#193E36}.line{fill:none;stroke:#44665F;stroke-width:2.4;marker-end:url(#arrow)}.soft{fill:none;stroke:#91A89A;stroke-width:1.8;stroke-dasharray:6 6}</style>
+<text class="title" x="70" y="86">AI Commons · Shared production and distribution</text>
+<text class="sub" x="72" y="133">People and AI build productive capacity together and share its output.</text>
+<text class="small" x="72" y="171">Mechanism design v0.1 · Single-meal software prototype today; a wider allocation network is not yet built.</text>
+<path class="line" d="M800 208V239" />
+<rect class="box" x="70" y="240" width="1460" height="96" />
+<text class="section" x="100" y="282">Three related problems, not just one meal</text>
+<text class="body" x="100" y="318">Hunger and food waste · Lack of access to productive resources · Who receives output and who decides?</text>
+<path class="line" d="M800 336V371" />
+<rect class="future" x="70" y="373" width="1460" height="111" />
+<text class="label" x="100" y="409">01   Pool productive resources | Dashed boxes are planned modules</text>
+<text class="body" x="100" y="444">Individuals: time, tools, compute, power and knowledge · Communities: kitchens, premises and storage</text>
+<text class="body" x="100" y="475">Organizations: farms, factories, logistics and robots · Open community: software, standards and tools</text>
+<path class="line" d="M800 484V520" />
+<rect class="future" x="70" y="522" width="1460" height="112" />
+<text class="label" x="100" y="559">02   Coordinate production with AI assistance | Start with small, verifiable tasks</text>
+<text class="body" x="100" y="594">Identify needs → compare options and costs → match tasks to resources → approve and carry out</text>
+<text class="body" x="100" y="625">People decide; AI advises. Every task has a responsible party and criteria for accepting the work.</text>
+<path class="line" d="M800 634V669" />
+<rect class="amber" x="70" y="671" width="1460" height="113" />
+<text class="label" x="100" y="707">03   Account for real output | Keep goods, costs and revenue separate</text>
+<text class="body" x="100" y="743">Output and stock · Payments and grants · Donated or estimated inputs · Earned and unrealized revenue</text>
+<text class="body" x="100" y="774">Cover necessary costs and reserve for maintenance, then allocate available goods under published rules.</text>
+<path class="line" d="M410 784V813H280V834" /><path class="line" d="M1190 784V813H1320V834" />
+<rect class="green" x="70" y="835" width="680" height="151" />
+<text class="head" x="100" y="877">04A   Essential goods by need</text>
+<text class="body" x="100" y="915">Food, water and other basic goods</text>
+<text class="body" x="100" y="946">No investment, payment or obedience required</text>
+<text class="small" x="100" y="974">Cash, housing and healthcare require separate arrangements.</text>
+<rect class="green" x="850" y="835" width="680" height="151" />
+<text class="head" x="880" y="877">04B   Rewards for contributions</text>
+<text class="body" x="880" y="915">Reward agreed work, equipment use or technical contributions</text>
+<text class="body" x="880" y="946">Confirm the work and deliver the promised reward.</text>
+<text class="small" x="880" y="974">No tokens or guaranteed dividends or returns.</text>
+<path class="line" d="M410 986V1055" /><path class="line" d="M1190 986V1055" />
+<rect class="box" x="70" y="1057" width="1460" height="105" />
+<text class="label" x="100" y="1093">05   Track what people actually receive</text>
+<text class="body" x="100" y="1127">Basic needs met · Contributions rewarded · Results fed into the next round · Oversight and appeals</text>
+<path class="line" d="M1530 1109H1568V726H1542" /><path class="line" d="M70 1109H30V726H58" /><path class="soft" d="M800 1162V1188" />
+<rect class="future" x="70" y="1190" width="1460" height="112" />
+<text class="label" x="100" y="1226">06   Build shared capacity across communities | Long-term plan</text>
+<text class="body" x="100" y="1261">Aquaponics → farm partnerships → food automation → robotics → cross-community networks</text>
+<text class="body" x="100" y="1292">Confirm real orders and production batches before expanding. A design is not existing capacity.</text>
+<path class="line" d="M104 1345V1320H1496V1345" />
+<text class="section" x="72" y="1389">Community oversight at each stage</text>
+<rect class="box" x="70" y="1415" width="462" height="115" />
+<text class="head" x="96" y="1456">Member governance</text><text class="body" x="96" y="1492">One person, one vote · Public rules</text>
+<rect class="box" x="569" y="1415" width="462" height="115" />
+<text class="head" x="595" y="1456">Independent audit</text><text class="body" x="595" y="1492">Evidence · Conflict checks · Appeals</text>
+<rect class="box" x="1068" y="1415" width="462" height="115" />
+<text class="head" x="1094" y="1456">Public records</text><text class="body" x="1094" y="1492">Publish redacted accounts for review</text>
+<rect class="plain" x="70" y="1563" width="1460" height="103" />
+<text class="label" x="100" y="1598">Charter timestamp on Bitcoin</text>
+<text class="body" x="100" y="1633">OpenTimestamps calendar reported transaction 8527219e…19c239 in block 981958.</text>
+<text class="small" x="100" y="1658">A timestamp is not evidence of funding, membership, output or future delivery. Private records stay off-chain.</text>
+<text class="body" x="72" y="1715">Goal: reduce waste, meet basic needs, honor contributions and build shared productive capacity.</text>
+</svg>

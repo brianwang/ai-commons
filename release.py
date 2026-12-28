@@ -9,7 +9,11 @@ PUBLIC = """.gitignore LICENSE README.md README.zh-CN.md CHARTER.md CHARTER.md.o
 app.py inference.py schema.sql requirements.txt release.py test_app.py test_release.py
 static/style.css templates/index.html templates/ledger.html docs/agreements.md docs/outreach.md
 docs/operations.md docs/media/one-meal.gif docs/media/one-meal.mp4
- docs/media/distribution-system.gif docs/media/distribution-system.mp4 docs/media/commons-distribution.png docs/media/commons-distribution.svg""".split()
+docs/media/distribution-system.en.gif docs/media/distribution-system.en.mp4
+docs/media/distribution-system.zh-CN.gif docs/media/distribution-system.zh-CN.mp4
+docs/media/commons-distribution.en.png docs/media/commons-distribution.en.svg
+docs/media/commons-distribution.zh-CN.png docs/media/commons-distribution.zh-CN.svg
+""".split()
 
 
 def package(destination):

@@ -4,11 +4,11 @@
 
 **让分配跟上生产。** 我们正在开源一套由人类与 AI 共建、共生产、共享成果的分配协作机制，先从一顿饭、一批菜开始验证。
 
-[参与首批试点](https://github.com/brianwang/ai-commons/issues/1)　·　[看社会机制演示](docs/media/distribution-system.mp4)
+[参与首批试点](https://github.com/brianwang/ai-commons/issues/1)　·　[看社会机制演示](docs/media/distribution-system.zh-CN.mp4)
 
-[查看机制图 PNG](docs/media/commons-distribution.png) · [下载可编辑 SVG](docs/media/commons-distribution.svg)
+[查看机制图 PNG](docs/media/commons-distribution.zh-CN.png) · [下载可编辑 SVG](docs/media/commons-distribution.zh-CN.svg)
 
-<img src="docs/media/commons-distribution.png" alt="AI Commons 社会运行机制图：从识别饥饿、贫困和分配问题，经过共同生产和双轨分配，到参与者反馈、再生产、治理与审计；虚线模块为长期规划。" width="100%">
+<img src="docs/media/commons-distribution.zh-CN.png" alt="AI Commons 社会运行机制图：从识别饥饿、贫困和分配问题，经过共同生产和双轨分配，到参与者反馈、再生产、治理与审计；虚线模块为长期规划。" width="100%">
 
 *实线表示设计中的运行逻辑；虚线是长期规划，不表示已具备实际产能。餐食只是第一项可核验的小试点，整体目标是解决饥饿、贫困和分配问题。*
 
@@ -21,17 +21,15 @@
 
 ## 社会机制演示 · 24 秒
 
-![AI Commons 双语社会机制演示：从饥饿、贫困和分配问题出发，经共同资源、AI 辅助生产、逐笔核算，进入按需保障和贡献回报两条分配路径，再反馈到治理和再生产。标明虚线规划和当前能力边界。](docs/media/distribution-system.gif)
+![AI Commons 中文社会机制演示：从饥饿、贫困和分配问题出发，经共同资源、AI 辅助生产、逐笔核算，进入按需保障和贡献回报两条分配路径，再反馈到治理和再生产。这是机制设计，并非已上线功能。](docs/media/distribution-system.zh-CN.gif)
 
-[看 24 秒完整视频](docs/media/distribution-system.mp4) · [下载机制图 PNG](docs/media/commons-distribution.png) · [可编辑 SVG](docs/media/commons-distribution.svg)
+[看 24 秒完整视频](docs/media/distribution-system.zh-CN.mp4) · [下载机制图 PNG](docs/media/commons-distribution.zh-CN.png) · [可编辑 SVG](docs/media/commons-distribution.zh-CN.svg)
 
 *视频解释的是目标机制，不是当前软件功能录像。鱼菜共生、机器人、规模化生产与按需分配网络仍是设计和规划；现有软件原型只覆盖一餐任务、履约与成本记录。*
 
 ## 当前软件原型 · 单餐任务
 
-![测试单界面：会员复核售罄后漏记的需求，厨房验收，会员现场领餐后核销。画面使用测试数据，不是实际供餐。](docs/media/one-meal.gif)
-
-*以上是原型的实际操作界面，使用测试数据。我们还没有完成现场供餐，也没有可报告的节约金额。*
+[在操作手册查看原型录像](docs/operations.md#当前软件原型录像)。录像使用测试数据，不是实际供餐记录。
 
 ## 卖了 15 份，明天该备几份？
 

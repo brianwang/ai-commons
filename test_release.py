@@ -27,24 +27,24 @@ class Distribution(unittest.TestCase):
                 self.assertIn("templates/index.html", names)
                 self.assertIn('communist distribution', arc.read('README.md').decode())
                 self.assertIn('The current prototype handles a single meal task', arc.read('README.md').decode())
-                for item in (
-                    "docs/operations.md",
-                    "docs/media/distribution-system.gif",
-                    "docs/media/distribution-system.mp4",
-                    "docs/media/commons-distribution.png",
-                    "docs/media/commons-distribution.svg",
-                    "docs/media/one-meal.gif",
-                    "docs/media/one-meal.mp4",
-                ):
-                    self.assertIn(item, names)
-                    self.assertIn(item, arc.read("README.md").decode())
                 english = arc.read("README.md").decode()
                 chinese = arc.read("README.zh-CN.md").decode()
                 self.assertTrue(english.startswith("# AI Commons\n"))
                 self.assertNotIn("## English", english)
                 self.assertIn("[简体中文](README.zh-CN.md)", english)
                 self.assertIn("[English](README.md)", chinese)
-                self.assertIn("docs/media/distribution-system.mp4", chinese)
+                for page, lang, other in ((english, "en", "zh-CN"), (chinese, "zh-CN", "en")):
+                    for stem, ext in (("commons-distribution", "png"), ("commons-distribution", "svg"),
+                                      ("distribution-system", "gif"), ("distribution-system", "mp4")):
+                        asset = f"docs/media/{stem}.{lang}.{ext}"
+                        self.assertIn(asset, names)
+                        self.assertIn(asset, page)
+                        self.assertNotIn(f"docs/media/{stem}.{other}.{ext}", page)
+                    self.assertNotIn("docs/media/one-meal.", page)
+                manual = arc.read("docs/operations.md").decode()
+                for ext in ("gif", "mp4"):
+                    self.assertIn(f"docs/media/one-meal.{ext}", names)
+                    self.assertIn(f"media/one-meal.{ext}", manual)
                 self.assertNotIn("127.0.0.1", english)
                 self.assertNotIn("127.0.0.1", chinese)
                 for line in arc.read("SHA256SUMS").decode().splitlines():
