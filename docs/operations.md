@@ -38,14 +38,12 @@ AI 使用 Ollama 本地服务 `127.0.0.1:11434`。可先运行 `ollama pull qwen
 
 ## 公开存证 / Timestamp
 
-以下命令均在仓库根目录运行。
-
-`CHARTER.md.ots` is an OpenTimestamps proof for the exact bytes of `CHARTER.md` only. A pending calendar receipt is not a Bitcoin confirmation. Verification requires the original file and a trusted, synchronized Bitcoin node. A timestamp does not prove a meal was served.
+[commons-verify 使用手册](commons-verify.md)介绍如何为指定的公开文件生成清单、检查完整性和核验比特币时间戳。安装 OpenTimestamps 客户端并配置本机 Bitcoin Core 后，在仓库根目录运行以下命令核验章程。命令会禁用公开日历查询和时间戳缓存。
 
 ```sh
-uvx --from opentimestamps-client ots info CHARTER.md.ots
-uvx --from opentimestamps-client ots upgrade CHARTER.md.ots
-uvx --from opentimestamps-client ots verify CHARTER.md.ots
+python commons_verify.py verify-file CHARTER.md CHARTER.md.ots
 ```
+
+`CHARTER.md.ots` 对应 `CHARTER.md` 的原始字节。待确认的回执要先升级，链上核验才可能通过。实际供餐需要另核对交付记录。
 
 仅章程存证。没有在链上发布会员数据、财务记录或可转移凭证。保留原版文件及其回执，新版本单独存证。`python release.py` 生成白名单源码包与 SHA256SUMS，已有文件不会覆盖。
