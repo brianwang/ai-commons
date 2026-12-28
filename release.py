@@ -7,7 +7,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 ROOT = Path(__file__).resolve().parent
 PUBLIC = """.gitignore LICENSE README.md CHARTER.md CHARTER.md.ots
 app.py inference.py schema.sql requirements.txt release.py test_app.py test_release.py
-static/style.css templates/index.html templates/ledger.html docs/agreements.md docs/outreach.md""".split()
+static/style.css templates/index.html templates/ledger.html docs/agreements.md docs/outreach.md
+docs/operations.md docs/media/one-meal.gif docs/media/one-meal.mp4""".split()
 
 
 def package(destination):

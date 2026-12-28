@@ -1,45 +1,49 @@
-# AI Commons · 共同餐桌
+# AI Commons · 人工智能公社
 
-**One verified contribution, one meal.** An open, local-first pilot for cooperative meal planning. A local model suggests tomorrow's preparation quantity. A member reviews the figures, a kitchen makes the decision and an independent reviewer handles disputes. No token, fundraising contract or automatic purchase. The first field trial is still needed.
+**让分配跟上生产。** 我们正在开源一套由人类与 AI 共建、共生产、共享成果的分配协作机制，先从一顿饭、一批菜开始验证。
 
-[合作邀请 / Pilot call](docs/outreach.md) · [试行章程 / Charter](CHARTER.md) · [空白协议](docs/agreements.md) · [Apache-2.0](LICENSE)
+[参与首批试点 · Join the pilot](https://github.com/brianwang/ai-commons/issues/1)　·　[看 20 秒演示 · Watch the demo](docs/media/one-meal.mp4)　·　[English](#english)
 
-首版支持一个社区、一家商户、一处自提点。将一餐与一份合约绑定，记录建议、人工决定、凭证、核销和下一轮误差。AI 预测不构成备餐指令。当前是本地试点工具，不宜直接对公网开放。
+## 链上创始存证
 
-## 本地启动 / Run locally
+**AI Commons 创始章程 V0.1 已记录在比特币主网**（OpenTimestamps，非智能合约、非代币）：
 
-Python 3.11+，SQLite，Flask。首次启动数据库为空。推荐独立虚拟环境。
+- 区块高度：**981958**（2026-12-28，北京时间）· 交易 `8527219e…19c239`
+- [Mempool 区块浏览器](https://mempool.space/tx/8527219e0b3d902f185384ca1216a52a9d61c0eed3e7594f13fd8f3b1219c239) · [Blockstream](https://blockstream.info/tx/8527219e0b3d902f185384ca1216a52a9d61c0eed3e7594f13fd8f3b1219c239) · [章程原文](CHARTER.md) · [存证回执](CHARTER.md.ots)
 
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m unittest -v
-python app.py
-```
+## 演示
 
-打开 http://127.0.0.1:5271 。每次重启默认使登录失效，账目保留。业务库在 `instance/commons.db`，限制本机访问并加密备份。仅在受控环境下运行，跨设备需另配 HTTPS、生产 WSGI、稳定的 `COMMONS_SESSION_KEY` 与 `COMMONS_HTTPS=1`，并完成数据保护、运维及合规审查。不得公开 Flask 开发服务器。
+![测试单界面：会员复核售罄后漏记的需求，厨房验收，会员现场领餐后核销。画面使用测试数据，不是实际供餐。](docs/media/one-meal.gif)
 
-AI 使用 Ollama 本地服务 `127.0.0.1:11434`。可先运行 `ollama pull qwen2.5:0.5b`，确认 `ollama list` 有对应模型。本地模型从上次观察需求、商家原计划和有前轮数据时的两轮需求均值中选择，完整候选与选择记录可在导出中查看。小模型仅用于管线验证，实际采用前应校准。模型失败会留下失败事件，可以重试。时间与 token 数不等于电费，用电和单价需凭电表和账单另记。建议与已知需求偏差超过 20% 且超过 1 份时提示复核，这个阈值是试点选项。
+*以上是原型的实际操作界面，使用测试数据。我们还没有完成现场供餐，也没有可报告的节约金额。*
 
-## 首单操作
+## 卖了 15 份，明天该备几份？
 
-1. 先落实当地责任主体、申诉渠道、食品资质、成本上限和备用餐。线下签署 A、B、C，约定可公开的任务说明。未核实前只用临时测试库。真实参与者各自注册。不要把敏感数据写入公开任务或凭证索引。
-2. 登记员当面核对去重、回避关联方，在本机运行 `python -m flask --app app:create_app verify 昵称 角色 已签A协议编号`。角色为 `member`、`shop`、`review`，每人可作为普通贡献者，工作人员不能接自己的单。仅限本机授权登记员执行，确认后不能自助更改。
-3. 商户登记一份任务，B 协议编号和餐位号分别唯一，餐位号来自同一份供餐清册（批次加份序号），独立复核员需按原单核对，不能自行换号，标题固定为相同菜名。先在草稿运行本地 AI，再由独立复核员核对实际凭据和供餐保障，批准公开。不要在可公开字段写经营明细。会员按线下 C 单号锁定任务并交付复核意见。线上系统不验证纸质凭证真伪，真实试点不得只看编号。
-4. 商户登记采纳决定，验收或说明拒收。48 小时未验收转独立复核。会员拒收后 7 天内可申诉，复核超过 3 天暂停新单。期限在服务收到请求时计算，人员通知由运营方负责。复核员只能凭双方同意和结算记录取消预留。
-5. 商户验收入库，会员现场确认餐食后出示领取码，商户核销。断网先保留权益。缺货、损坏、未到场依约补领，作废旧码，贡献者确认替代方案后，用全新的入库凭证补餐。食品安全异常须现场停用，不能靠软件替代召回和法定责任。
-6. 商户登记当天实绩，下一次同商户同标题推理会读取上次已录结果的数字。按时间顺序操作，同一菜品不要交叉录入多个营业日。模型只读取汇总数字与日期。销售加未满足份数为观察需求，误差为建议减观察需求。包括拒绝采纳的情况，不能把单日差额当作节省金额。
-7. 账目按承担方、凭证行逐条录入，金额填总分数，数量用整数克、瓦时、分钟等。免费抵扣、实付、估算、外部资助、内部转账分列。内部转账填一次，备注双方，不重复计入外部现金。缺凭证记录待核，查清后冲销再重记。独立复核员核对原票，确认 AI、人工、食材、物流、设备五类均有未冲销的成本或估算凭据再结账，零成本也要记录依据，例如自提无需配送费。确保无漏项、无重复分摊后结账。结账后有调整须重新确认。完整成本为本单已核实付加估算，免费抵扣单列。按单导出 JSON 用于私下对账，不能公开。跨方抵销、盘点、完整性核定及表决仍需人工执行。
+假设一份青菜饭中午就卖完了，后来又有两个人想点。收银记录只有 15 份，厨房却需要知道还有两份没卖成。
 
-## 公开存证 / Timestamp
+AI 可以给出备餐建议。会员用手机核对点单记录，说明漏了什么，厨师再决定明天做多少。**只要复核工作按约验收通过，即使厨房没采用 AI 的建议，会员也能领取约定的餐食。** 发生争议时，由独立复核员查验原始记录。
 
-`CHARTER.md.ots` is an OpenTimestamps proof for the exact bytes of `CHARTER.md` only. A pending calendar receipt is not a Bitcoin confirmation. Verification requires the original file and a trusted, synchronized Bitcoin node. A timestamp does not prove a meal was served.
+第一顿验证的是机制：贡献被记录，成果按约交付。一顿饭是验证分配机制的起点，不是目的——AI 要服务的是整个共产主义分配机制的落地。
 
-```sh
-uvx --from opentimestamps-client ots info CHARTER.md.ots
-uvx --from opentimestamps-client ots upgrade CHARTER.md.ots
-uvx --from opentimestamps-client ots verify CHARTER.md.ots
-```
+## 第一批合作，想和你一起核对什么？
 
-仅章程存证。没有在链上发布会员数据、财务记录或可转移凭证。保留原版文件及其回执，新版本单独存证。`python release.py` 生成白名单源码包与 SHA256SUMS，已有文件不会覆盖。
+| 你可以参与的事 | 试点结束后，双方能核对的结果 |
+| --- | --- |
+| **鱼菜共生基地或食品供应商**：选一批叶菜，记录出货净重、价格和运费 | 对照厨房过秤和拒收记录，算出每公斤实际接收成本 |
+| **餐厅或食堂**：选一道菜，先记下原计划，再看建议 | 比较原计划和建议各差几份，同时看报废量与没买到的人数 |
+| **社区成员**：用手机核对一条记录，提交依据 | 接单前看清验收条件、供餐方与备用安排，领餐后核对履约记录 |
+| **设备伙伴、研究者或资助方**：借出厨房秤、插座电表，或帮助检查测量方法 | 区分实际支出、借用设备和无偿工时，了解哪些成本仍需承担 |
+
+[在招募页留言](https://github.com/brianwang/ai-commons/issues/1)，写下大致地区和愿意参与的一件事就够了。无需缴费或先送样品。请勿公开电话、顾客信息或原始票据。
+
+## English
+
+**Can someone earn a meal by checking a kitchen’s AI forecast on a phone?** We’re seeking a kitchen and an aquaponics grower or food supplier for our first field trial. The demo shows the working prototype with test data, not a real delivery.
+
+If a kitchen sold 15 meals before running out, two later requests might never appear in the sales log. A member checks the records, and the cook decides how much to prepare. Once the agreed review is accepted, the member earns the meal even if the cook rejects the AI suggestion.
+
+For one batch of greens, we want to compare dispatch and receipt weights, rejected produce and delivery costs. For one dish, we’ll track waste and missed orders together. We welcome equipment loans and independent advice on measurement. [Tell us how you could help](https://github.com/brianwang/ai-commons/issues/1) without posting personal or business records.
+
+---
+
+[合作邀请](docs/outreach.md) · [试行章程](CHARTER.md) · [协议模板](docs/agreements.md) · [开发与试点操作手册](docs/operations.md) · [Apache-2.0](LICENSE)
