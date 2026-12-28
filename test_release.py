@@ -25,6 +25,8 @@ class Distribution(unittest.TestCase):
                 )
                 self.assertIn("CHARTER.md.ots", names)
                 self.assertIn("templates/index.html", names)
+                for path in ("commons_verify.py", "test_commons_verify.py", "docs/commons-verify.md"):
+                    self.assertIn(path, names)
                 self.assertIn('communist distribution', arc.read('README.md').decode())
                 self.assertIn('The current prototype handles a single meal task', arc.read('README.md').decode())
                 english = arc.read("README.md").decode()
