@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1600 1760" role="img" aria-labelledby="title desc">
+<title id="title">AI Commons：人类与 AI 共建、共享的社会运行机制</title>
+<desc id="desc">以饥饿、贫困与分配问题为起点，展示资源进入共同生产、真实收益核算、按需保障、贡献回报与再生产的双轨机制，以及社区治理、审计和区块链存证。当前仅验证单餐履约，农业、机器人和跨地区网络属于规划。</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2L10 6L2 10" fill="none" stroke="#44665F" stroke-width="1.8"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#193E36}.title{font-size:46px;font-weight:700}.sub{font-size:23px}.section{font-size:27px;font-weight:700}.head{font-size:26px;font-weight:700}.body{font-size:21px}.small{font-size:18px}.label{font-size:19px;font-weight:700}.box{fill:#FCFDF8;stroke:#96B4A5;stroke-width:1.6;rx:16}.plain{fill:#FCFDF8;stroke:#CBD9CD;stroke-width:1.2;rx:16}.future{fill:#FFFFFF;stroke:#809890;stroke-width:1.7;stroke-dasharray:7 5;rx:16}.green{fill:#DCEBDD;stroke:#79A68B;stroke-width:1.5;rx:15}.amber{fill:#F5EAD4;stroke:#B79A61;stroke-width:1.5;rx:15}.ink{fill:#193E36}.line{fill:none;stroke:#44665F;stroke-width:2.4;marker-end:url(#arrow)}.soft{fill:none;stroke:#91A89A;stroke-width:1.8;stroke-dasharray:6 6}</style>
+<text class="title" x="70" y="86">AI Commons · 人工智能公社</text>
+<text class="sub" x="72" y="133">让生产服务于共同生活：人类与 AI 共建 · 共生产 · 共享成果</text>
+<text class="small" x="72" y="171">社会运行机制设计 v0.1 · 2026-12-28 · 当前为单餐履约原型，非已实现的社会制度</text>
+<path class="line" d="M800 208V239"/>
+<rect class="box" x="70" y="240" width="1460" height="96"/>
+<text class="section" x="100" y="282">要解决的不是“做一顿饭”，而是三个相互关联的问题</text>
+<text class="body" x="100" y="318">饥饿与食物浪费　·　基本需要与生产机会不足　·　资源归谁、成果归谁、谁决定</text>
+<path class="line" d="M800 336V371"/>
+<rect class="future" x="70" y="373" width="1460" height="111"/>
+<text class="label" x="100" y="409">01　汇集可贡献的资源｜虚线＝规划中的协作模块</text>
+<text class="body" x="100" y="444">个人：时间、设备、算力、电力、知识　　社区：厨房、场地、仓储</text>
+<text class="body" x="100" y="475">组织：农场、工厂、物流、机器人　　全球社区：软件、标准、协作工具</text>
+<path class="line" d="M800 484V520"/>
+<rect class="future" x="70" y="522" width="1460" height="112"/>
+<text class="label" x="100" y="559">02　AI 辅助协调真实生产｜先做小而可验收的任务，不自动支配资源</text>
+<text class="body" x="100" y="594">识别需求 → 比较方案与成本 → 匹配任务和资源 → 人工确认与执行</text>
+<text class="body" x="100" y="625">人类掌握决策权；AI 提供建议；每项生产任务都有责任方与验收标准</text>
+<path class="line" d="M800 634V669"/>
+<rect class="amber" x="70" y="671" width="1460" height="113"/>
+<text class="label" x="100" y="707">03　产出进入共同核算｜实物、成本与收益分别记账，不用模型估值代替现金</text>
+<text class="body" x="100" y="743">产出与库存 · 实付与资助 · 无偿与估算贡献 · 经营收入与未实现收益</text>
+<text class="body" x="100" y="774">先扣除必要成本并预留维护，剩余部分按事前公开规则进入两类轨道</text>
+<path class="line" d="M410 784V813H280V834"/><path class="line" d="M1190 784V813H1320V834"/>
+<rect class="green" x="70" y="835" width="680" height="151"/>
+<text class="head" x="100" y="877">04A　基础保障：按需获得</text>
+<text class="body" x="100" y="915">食物、饮水、基本生活用品等</text>
+<text class="body" x="100" y="946">不以付费或投资为前提，也不要求服从</text>
+<text class="small" x="100" y="974">现金、住房、医疗属于另设的独立保障机制</text>
+<rect class="green" x="850" y="835" width="680" height="151"/>
+<text class="head" x="880" y="877">04B　贡献回报：依约分享</text>
+<text class="body" x="880" y="915">按事先约定的劳动、设备、技术成果回报</text>
+<text class="body" x="880" y="946">贡献须验收，成果须实际交付</text>
+<text class="small" x="880" y="974">不按人口或身份发币；不承诺分红、代币或收益</text>
+<path class="line" d="M410 986V1055"/><path class="line" d="M1190 986V1055"/>
+<rect class="box" x="70" y="1057" width="1460" height="105"/>
+<text class="label" x="100" y="1093">05　结果回到每个参与者的生活</text>
+<text class="body" x="100" y="1127">基本需要得到支持　·　贡献获得认可与回报　·　真实使用情况反馈 AI　·　成员监督与申诉</text>
+<path class="line" d="M1530 1109H1568V726H1542"/><text class="label" x="1460" y="946">再生产</text>
+<text class="small" x="1579" y="840">扩大</text><text class="small" x="1579" y="866">协作</text>
+<path class="line" d="M70 1109H30V726H58"/><text class="label" x="76" y="946">再投入</text>
+<text class="small" x="78" y="840">设备</text><text class="small" x="78" y="866">知识</text>
+<path class="soft" d="M800 1162V1188"/>
+<rect class="future" x="70" y="1190" width="1460" height="112"/>
+<text class="label" x="100" y="1226">06　从社区协作走向更大范围的生产资料共建｜长期规划</text>
+<text class="body" x="100" y="1261">鱼菜共生 → 农业合作 → 自动化食品供应 → 机器人 → 跨社区网络</text>
+<text class="body" x="100" y="1292">先以真实订单和批次验证，再决定扩大生产，不把概念图当成已有生产能力</text>
+<path class="line" d="M104 1345V1320H1496V1345"/>
+<text class="section" x="72" y="1389">贯穿全程的公共治理</text>
+<rect class="box" x="70" y="1415" width="462" height="115"/>
+<text class="head" x="96" y="1456">成员治理</text><text class="body" x="96" y="1492">一人一票 · 公开规则 · 修改公示</text>
+<rect class="box" x="569" y="1415" width="462" height="115"/>
+<text class="head" x="595" y="1456">独立审计</text><text class="body" x="595" y="1492">凭证核验 · 回避冲突 · 申诉</text>
+<rect class="box" x="1068" y="1415" width="462" height="115"/>
+<text class="head" x="1094" y="1456">存证与公开</text><text class="body" x="1094" y="1492">公开脱敏账目摘要 · 可验证性</text>
+<rect class="plain" x="70" y="1563" width="1460" height="103"/>
+<text class="label" x="100" y="1598">已存在的链上记录</text>
+<text class="body" x="100" y="1633">创始章程 OpenTimestamps：交易 8527219e…19c239 · 区块 981958</text>
+<text class="small" x="100" y="1658">证明文本的存在时间，不证明资金、成员、产能或未来分配承诺；会员和经营数据不上链</text>
+<text class="body" x="72" y="1715">设计目标：减少浪费、补足基本需要、让贡献者获得合理回报，并逐步扩大共同拥有的生产资料。</text>
+</svg>

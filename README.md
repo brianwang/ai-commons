@@ -4,6 +4,14 @@
 
 [参与首批试点 · Join the pilot](https://github.com/brianwang/ai-commons/issues/1)　·　[看 20 秒演示 · Watch the demo](docs/media/one-meal.mp4)　·　[English](#english)
 
+**中文：**[查看机制图 PNG](docs/media/commons-distribution.png) · [下载可编辑 SVG](docs/media/commons-distribution.svg)
+
+**English:** [View system diagram PNG](docs/media/commons-distribution.png) · [Editable SVG source](docs/media/commons-distribution.svg)
+
+<img src="docs/media/commons-distribution.png" alt="AI Commons 社会运行机制图：从识别饥饿、贫困和分配问题，经过共同生产和双轨分配，到参与者反馈、再生产、治理与审计；虚线模块为长期规划。" width="100%">
+
+*实线表示设计中的运行逻辑；虚线是长期规划，不表示已具备实际产能。餐食只是第一项可核验的小试点，整体目标是解决饥饿、贫困和分配问题。*
+
 ## 链上创始存证
 
 **AI Commons 创始章程 V0.1 已记录在比特币主网**（OpenTimestamps，非智能合约、非代币）：
