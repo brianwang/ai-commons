@@ -2,7 +2,7 @@
 
 **让分配跟上生产。** 我们正在开源一套由人类与 AI 共建、共生产、共享成果的分配协作机制，先从一顿饭、一批菜开始验证。
 
-[参与首批试点 · Join the pilot](https://github.com/brianwang/ai-commons/issues/1)　·　[看 20 秒演示 · Watch the demo](docs/media/one-meal.mp4)　·　[English](#english)
+[参与首批试点 · Join the pilot](https://github.com/brianwang/ai-commons/issues/1)　·　[看社会机制演示 · Watch the system demo](docs/media/distribution-system.mp4)　·　[English](#english)
 
 **中文：**[查看机制图 PNG](docs/media/commons-distribution.png) · [下载可编辑 SVG](docs/media/commons-distribution.svg)
 
@@ -19,7 +19,15 @@
 - 区块高度：**981958**（2026-12-28，北京时间）· 交易 `8527219e…19c239`
 - [Mempool 区块浏览器](https://mempool.space/tx/8527219e0b3d902f185384ca1216a52a9d61c0eed3e7594f13fd8f3b1219c239) · [Blockstream](https://blockstream.info/tx/8527219e0b3d902f185384ca1216a52a9d61c0eed3e7594f13fd8f3b1219c239) · [章程原文](CHARTER.md) · [存证回执](CHARTER.md.ots)
 
-## 演示
+## 社会机制演示 · 24 秒
+
+![AI Commons 双语社会机制演示：从饥饿、贫困和分配问题出发，经共同资源、AI 辅助生产、逐笔核算，进入按需保障和贡献回报两条分配路径，再反馈到治理和再生产。标明虚线规划和当前能力边界。](docs/media/distribution-system.gif)
+
+[看 24 秒完整视频](docs/media/distribution-system.mp4) · [下载中英机制图 PNG](docs/media/commons-distribution.png) · [可编辑 SVG](docs/media/commons-distribution.svg)
+
+*视频解释的是目标机制，不是当前软件功能录像。鱼菜共生、机器人、规模化生产与按需分配网络仍是设计和规划；现有软件原型只覆盖一餐任务、履约与成本记录。*
+
+## 当前软件原型 · 单餐任务
 
 ![测试单界面：会员复核售罄后漏记的需求，厨房验收，会员现场领餐后核销。画面使用测试数据，不是实际供餐。](docs/media/one-meal.gif)
 
@@ -46,13 +54,21 @@ AI 可以给出备餐建议。会员用手机核对点单记录，说明漏了�
 
 ## English
 
-**Let distribution catch up with production.** AI Commons is an open project exploring how people and AI can build productive capacity together—and how the essentials it creates can be shared fairly. Our goal is to help address hunger and poverty by making production more cooperative, accountable and accessible.
+**Let distribution catch up with production.** AI Commons explores practical mechanisms for communist distribution in an AI-driven economy: people and AI build productive capacity together, essentials are provided according to need, and contributors share agreed rewards. The aim is to help address hunger and poverty through cooperative, accountable production.
 
 This is a long-term design, not a claim that we have solved scarcity or built a working allocation network. Today, we have a local software prototype and a proposed governance model. The first field test is deliberately small: trace one batch of greens and see whether an accepted contribution can be fulfilled as agreed.
 
 ![AI Commons system map: verified contributions and shared resources support human-supervised production; actual output and costs enter the books; essential goods follow a needs-based provision path, while contributions earn only pre-agreed rewards. Governance, audit and record verification cross the full cycle. Dashed boxes mark long-term plans.](docs/media/commons-distribution.png)
 
 *The model distinguishes needs-based provision of essential goods from agreed rewards for contributions. It does not promise cash, housing or healthcare. Those require separate institutions and funding. Core production, needs, costs, obligations and allocations would have to be verified in the real world. The dashed modules—including aquaponics, robotics and cross-community production—are plans, not existing capacity.*
+
+### System mechanism demo · 24 seconds
+
+![Bilingual system demo: hunger, poverty and allocation; shared resources; AI-assisted production under human control; auditable accounts; two distinct paths for needs-based provision and agreed contribution rewards; governance and reinvestment. Dashed elements are plans, not existing capacity.](docs/media/distribution-system.gif)
+
+[Watch the 24-second system demo](docs/media/distribution-system.mp4) · [Editable bilingual system map](docs/media/commons-distribution.svg)
+
+*This animation explains a proposed mechanism; it is not a feature walkthrough. The current prototype handles a single meal task, fulfillment and cost records. Scaled production and a needs-based allocation network remain unbuilt.*
 
 ## The allocation mechanism
 
@@ -89,7 +105,7 @@ The byte-level digest of Charter v0.1 has an OpenTimestamps proof associated wit
 - Block height: **981958** · Transaction: `8527219e…19c239`
 - [Mempool](https://mempool.space/tx/8527219e0b3d902f185384ca1216a52a9d61c0eed3e7594f13fd8f3b1219c239) · [Blockstream](https://blockstream.info/tx/8527219e0b3d902f185384ca1216a52a9d61c0eed3e7594f13fd8f3b1219c239) · [Charter](CHARTER.md) · [OpenTimestamps proof](CHARTER.md.ots)
 
-## Prototype demonstration
+## Current software prototype: one meal task
 
 ![Working prototype screens showing a sample meal task with test data. This is a software demo, not a record of a completed food delivery.](docs/media/one-meal.gif)
 

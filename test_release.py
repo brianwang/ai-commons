@@ -25,7 +25,17 @@ class Distribution(unittest.TestCase):
                 )
                 self.assertIn("CHARTER.md.ots", names)
                 self.assertIn("templates/index.html", names)
-                for item in ("docs/operations.md", "docs/media/one-meal.gif", "docs/media/one-meal.mp4"):
+                self.assertIn('communist distribution', arc.read('README.md').decode())
+                self.assertIn('The current prototype handles a single meal task', arc.read('README.md').decode())
+                for item in (
+                    "docs/operations.md",
+                    "docs/media/distribution-system.gif",
+                    "docs/media/distribution-system.mp4",
+                    "docs/media/commons-distribution.png",
+                    "docs/media/commons-distribution.svg",
+                    "docs/media/one-meal.gif",
+                    "docs/media/one-meal.mp4",
+                ):
                     self.assertIn(item, names)
                     self.assertIn(item, arc.read("README.md").decode())
                 self.assertNotIn(b"127.0.0.1", arc.read("README.md"))
