@@ -71,4 +71,4 @@ Shared food production could be a first step toward a broader cooperative system
 
 ---
 
-[Pilot invitation](docs/outreach.md) · [Charter](CHARTER.md) · [Agreement templates](docs/agreements.md) · [Developer and pilot manual](docs/operations.md) · [Apache-2.0](LICENSE)
+[Pilot invitation](docs/outreach.md) · [Community rules (draft)](docs/community-rules.md) · [Ecosystem loop design](docs/ecosystem.md) · [Charter](CHARTER.md) · [Agreement templates](docs/agreements.md) · [Developer and pilot manual](docs/operations.md) · [Apache-2.0](LICENSE)

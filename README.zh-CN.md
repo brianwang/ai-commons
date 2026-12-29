@@ -60,4 +60,4 @@ AI 可以给出备餐建议。会员用手机核对点单记录，说明漏了�
 
 ---
 
-[合作邀请](docs/outreach.md) · [试行章程](CHARTER.md) · [协议模板](docs/agreements.md) · [开发与试点操作手册](docs/operations.md) · [Apache-2.0](LICENSE)
+[合作邀请](docs/outreach.md) · [社区规则（讨论稿）](docs/community-rules.md) · [生态闭环模式](docs/ecosystem.md) · [试行章程](CHARTER.md) · [协议模板](docs/agreements.md) · [开发与试点操作手册](docs/operations.md) · [Apache-2.0](LICENSE)

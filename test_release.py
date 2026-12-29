@@ -25,12 +25,15 @@ class Distribution(unittest.TestCase):
                 )
                 self.assertIn("CHARTER.md.ots", names)
                 self.assertIn("templates/index.html", names)
-                for path in ("commons_verify.py", "test_commons_verify.py", "docs/commons-verify.md"):
+                for path in ("commons_verify.py", "test_commons_verify.py", "docs/commons-verify.md",
+                             "docs/community-rules.md", "docs/ecosystem.md"):
                     self.assertIn(path, names)
                 self.assertIn('communist distribution', arc.read('README.md').decode())
                 self.assertIn('The current prototype handles a single meal task', arc.read('README.md').decode())
                 english = arc.read("README.md").decode()
                 chinese = arc.read("README.zh-CN.md").decode()
+                self.assertIn("[Community rules (draft)](docs/community-rules.md)", english)
+                self.assertIn("[社区规则（讨论稿）](docs/community-rules.md)", chinese)
                 self.assertTrue(english.startswith("# AI Commons\n"))
                 self.assertNotIn("## English", english)
                 self.assertIn("[简体中文](README.zh-CN.md)", english)
