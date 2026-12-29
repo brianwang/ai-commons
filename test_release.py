@@ -32,8 +32,11 @@ class Distribution(unittest.TestCase):
                 self.assertIn('The current prototype handles a single meal task', arc.read('README.md').decode())
                 english = arc.read("README.md").decode()
                 chinese = arc.read("README.zh-CN.md").decode()
-                self.assertIn("[Community rules (draft)](docs/community-rules.md)", english)
-                self.assertIn("[社区规则（讨论稿）](docs/community-rules.md)", chinese)
+                for stem in ("community-rules", "ecosystem"):
+                    self.assertIn(f"](docs/{stem}.en.md)", english)
+                    self.assertIn(f"](docs/{stem}.md)", chinese)
+                    self.assertIn(f"[English]({stem}.en.md)", arc.read(f"docs/{stem}.md").decode())
+                    self.assertIn(f"[简体中文]({stem}.md)", arc.read(f"docs/{stem}.en.md").decode())
                 self.assertTrue(english.startswith("# AI Commons\n"))
                 self.assertNotIn("## English", english)
                 self.assertIn("[简体中文](README.zh-CN.md)", english)
