@@ -87,13 +87,13 @@ Record who bears each cost, along with the amount, quantity, evidence, and verif
 
 Reverse and correct errors with new entries rather than deleting or overwriting the original. Reconcile commitments separately from physical stock. Avoid charging the same cost twice; eliminate internal transfers when consolidating accounts.
 
-**Article 18. Secure resources before making commitments**
+**Article 18. Secure cash and capacity before each announcement**
 
-Before announcing a meal, confirm its funding and backup supply. Suspend new commitments if the budget falls short. Existing commitments remain subject to the agreed terms.
+Before announcing each service session, the responsible operator must verify available cash, primary supply capacity, and independent backup capacity. Available cash must be net of existing debts, restricted or committed funds, and non-meal operating expenses, and must cover the session's non-meal costs plus the agreed upper limits for both the committed primary meals and backup meals. Primary and backup capacity must each cover the number of meals to be promised. If the cash or either capacity check fails, do not announce the session or add meal commitments. Existing commitments remain due under their agreements.
 
-**Article 19. When to pause**
+**Article 19. Verify full costs before renewal; pause when safeguards fail**
 
-Pause new commitments if there is a food-safety issue, no viable backup, unsecured funding, no independent review, a cost overrun, or an unresolved dispute. Stop the affected operation when necessary, preserve evidence, and use the agreed review or appeals process.
+Before each renewal or expansion, the finance lead must recalculate whether verified, recurring receipts can cover the complete costs of the proposed next period and necessary reinvestment. Do not treat forecast savings, unpaid invoices, temporary advances, or one-time donations as recurring income. If coverage is insufficient, do not automatically renew or expand uncommitted capacity; first adjust the plan and secure the required funds. Also pause new commitments for food-safety issues, missing backup supply or independent review, cost overruns, or unresolved disputes. Stop affected operations where necessary, preserve evidence, and use the agreed review or appeals process.
 
 ## Chapter 6. Governance and timestamping
 
