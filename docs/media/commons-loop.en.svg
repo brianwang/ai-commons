@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1600 1760" role="img" aria-labelledby="title desc">
+<title id="title">COMMUNIA ecosystem loop: real needs to shared production, dual-track distribution and reproduction</title>
+<desc id="desc">Flow chart: real needs become a demand plan and feed shared productive resources; AI and people produce together and account for every cost; output splits into needs-based provision and agreed contribution rewards; surplus follows pre-agreed rules into reproduction; income and surplus return to productive resources, closing the loop. Governance and timestamping run throughout. A design draft; the pilot is not yet contracted.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2L10 6L2 10" fill="none" stroke="#44665F" stroke-width="1.8" /></marker></defs>
+<style>text{font-family:'Noto Sans','DejaVu Sans',sans-serif;fill:#193E36}.title{font-size:46px;font-weight:700}.sub{font-size:23px}.section{font-size:27px;font-weight:700}.head{font-size:25px;font-weight:700}.body{font-size:21px}.small{font-size:18px}.label{font-size:19px;font-weight:700}.chip{font-size:17px;font-weight:700;fill:#15594A}.box{fill:#FCFDF8;stroke:#96B4A5;stroke-width:1.6;rx:16}.green{fill:#DCEBDD;stroke:#79A68B;stroke-width:1.5;rx:15}.amber{fill:#F5EAD4;stroke:#B79A61;stroke-width:1.5;rx:15}.chipbox{fill:#EAF4E9;stroke:#79A68B;stroke-width:1.4;rx:11}.line{fill:none;stroke:#44665F;stroke-width:2.4;marker-end:url(#arrow)}.loop{fill:none;stroke:#2F7D6B;stroke-width:3.2;marker-end:url(#arrow)}</style>
+<text class="title" x="70" y="86">COMMUNIA · The AI Commons</text>
+<text class="sub" x="72" y="133">Ecosystem loop: real needs → shared production → dual-track distribution → reproduction</text>
+<text class="small" x="72" y="171">Ecosystem loop design v1.0 · 2026-12-29 · Design draft; the first pilot COMMUNIA ONE is not yet contracted and no delivery has occurred</text>
+<path class="line" d="M800 208V239" />
+<rect class="box" x="70" y="240" width="1460" height="96" />
+<text class="section" x="100" y="282">Start: real needs and allocation problems</text>
+<text class="body" x="100" y="318">Hunger, poverty and resource allocation · Basic essentials · Unmet needs must be recorded, not only meals served</text>
+<path class="line" d="M800 336V371" />
+<rect class="box" x="70" y="373" width="1460" height="96" />
+<text class="label" x="100" y="415">00 · Demand plan and production scheduling</text>
+<text class="body" x="100" y="451">Turn needs into executable orders and tasks · Budget, capacity and backups secured first · Lock resources before promising</text>
+<path class="line" d="M800 469V500" />
+<rect class="box" x="70" y="502" width="1460" height="192" />
+<text class="label" x="100" y="544">01 · Shared productive resources: who builds this</text>
+<text class="body" x="100" y="580">Compute · Power · Land · Factories · Equipment · Technology · Capital · Knowledge  |  No extra votes from contributions; one person, one vote</text>
+<rect class="chipbox" x="100" y="600" width="226" height="52" />
+<text class="chip" x="213" y="633" text-anchor="middle">Individuals</text>
+<rect class="chipbox" x="338" y="600" width="226" height="52" />
+<text class="chip" x="451" y="633" text-anchor="middle">Community</text>
+<rect class="chipbox" x="576" y="600" width="226" height="52" />
+<text class="chip" x="689" y="633" text-anchor="middle">Producers</text>
+<rect class="chipbox" x="814" y="600" width="226" height="52" />
+<text class="chip" x="927" y="633" text-anchor="middle">Businesses</text>
+<rect class="chipbox" x="1052" y="600" width="226" height="52" />
+<text class="chip" x="1165" y="633" text-anchor="middle">Contributors</text>
+<rect class="chipbox" x="1290" y="600" width="226" height="52" />
+<text class="chip" x="1403" y="633" text-anchor="middle">Backers</text>
+<text class="small" x="100" y="681">Anyone can be both a contributor and a recipient; people unable to contribute still receive essentials by need</text>
+<path class="line" d="M800 694V725" />
+<rect class="box" x="70" y="727" width="1460" height="113" />
+<text class="label" x="100" y="765">02 · AI proposes, people decide · production never starts on its own</text>
+<text class="body" x="100" y="801">Forecast demand → compare options and costs → match tasks with resources → human confirmation and execution</text>
+<text class="body" x="100" y="832">Every task has an accountable owner and acceptance criteria · AI errors never cancel agreed rewards for qualified work</text>
+<path class="line" d="M800 840V871" />
+<rect class="amber" x="70" y="873" width="1460" height="113" />
+<text class="label" x="100" y="911">03 · Actual output and itemized accounting · cash, goods and estimates kept apart</text>
+<text class="body" x="100" y="947">Goods and inventory · Paid and estimated · Free and subsidized · Contributions and acceptance</text>
+<text class="body" x="100" y="978">Cover full costs and honor existing promises first; only the surplus moves to allocation</text>
+<path class="line" d="M410 986V1015H280V1018" />
+<path class="line" d="M1190 986V1015H1320V1018" />
+<rect class="green" x="70" y="1019" width="680" height="160" />
+<text class="head" x="100" y="1061">04A · Needs-based provision</text>
+<text class="body" x="100" y="1099">Basic meals and everyday essentials</text>
+<text class="body" x="100" y="1130">No membership, labor, payment or proof of need</text>
+<text class="small" x="100" y="1161">When supply runs out, unmet requests are recorded honestly</text>
+<rect class="green" x="850" y="1019" width="680" height="160" />
+<text class="head" x="880" y="1061">04B · Contribution rewards</text>
+<text class="body" x="880" y="1099">Deliverables, acceptance and reward locked in advance</text>
+<text class="body" x="880" y="1130">Paid as agreed, regardless of merchant profit</text>
+<text class="small" x="880" y="1161">No tokens, no dividends, never a substitute for legal wages</text>
+<path class="line" d="M410 1179V1225H790V1243" />
+<path class="line" d="M1190 1179V1225H810V1243" />
+<rect class="box" x="70" y="1247" width="1460" height="110" />
+<text class="label" x="100" y="1285">05 · Surplus follows pre-agreed public rules (shares are a draft, pending member review)</text>
+<text class="body" x="100" y="1321">Promises first → reproduction 40% · more needs-based provision 30% · R&amp;D and new tasks 15% · risk reserve 10% · education &amp; governance 5%</text>
+<path class="line" d="M800 1357V1385" />
+<rect class="box" x="70" y="1387" width="1460" height="110" />
+<text class="label" x="100" y="1425">06 · Reproduce capacity and operating income</text>
+<text class="body" x="100" y="1461">New equipment, capacity and open-source tools · service orders and joint purchasing create repeatable income · flows back to 01</text>
+<path class="line" d="M800 1497V1524" />
+<rect class="box" x="70" y="1526" width="1460" height="120" />
+<text class="label" x="100" y="1566">Governance and timestamping run throughout</text>
+<text class="body" x="100" y="1602">One verified person, one vote · contribution / acceptance / review kept separate</text>
+<text class="body" x="100" y="1632">Only approved de-identified summaries are timestamped · a timestamp proves a file existed, not that delivery happened</text>
+<path class="loop" d="M1530 1442H1562V600H1536" />
+<text class="small" transform="rotate(-90 1586 1010)" x="1586" y="1010" text-anchor="middle">Reproduction loop</text>
+<text class="small" x="72" y="1686">Three loops must all hold: production (needs → production → consumption) · economy (income → costs → reinvestment) · society (output → better lives → more builders)</text>
+<text class="small" x="72" y="1722">First pilot: COMMUNIA ONE · one free meal a week (planned) · solid lines are designed mechanisms; nothing unsigned has happened yet</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1600 1760" role="img" aria-labelledby="title desc">
+<title id="title">COMMUNIA 生态闭环：从真实需求到共同生产、双轨分配与再生产</title>
+<desc id="desc">流程图：真实需求经需求汇总与生产计划进入共同生产资料，由 AI 与人类共同生产并逐笔核算，产出分别进入按需保障与贡献回报两条路径，结余按事前规则分配后扩大再生产，收入与结余回流生产资料形成闭环。治理与存证贯穿全程。设计稿，试点尚未签约。</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2L10 6L2 10" fill="none" stroke="#44665F" stroke-width="1.8" /></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#193E36}.title{font-size:46px;font-weight:700}.sub{font-size:23px}.section{font-size:27px;font-weight:700}.head{font-size:26px;font-weight:700}.body{font-size:21px}.small{font-size:18px}.label{font-size:19px;font-weight:700}.chip{font-size:18px;font-weight:700;fill:#15594A}.box{fill:#FCFDF8;stroke:#96B4A5;stroke-width:1.6;rx:16}.green{fill:#DCEBDD;stroke:#79A68B;stroke-width:1.5;rx:15}.amber{fill:#F5EAD4;stroke:#B79A61;stroke-width:1.5;rx:15}.chipbox{fill:#EAF4E9;stroke:#79A68B;stroke-width:1.4;rx:11}.soft{fill:none;stroke:#91A89A;stroke-width:1.8;stroke-dasharray:6 6}.line{fill:none;stroke:#44665F;stroke-width:2.4;marker-end:url(#arrow)}.loop{fill:none;stroke:#2F7D6B;stroke-width:3.2;marker-end:url(#arrow)}</style>
+<text class="title" x="70" y="86">COMMUNIA · 人工智能公社</text>
+<text class="sub" x="72" y="133">生态闭环：真实需求 → 共同生产 → 双轨分配 → 再生产</text>
+<text class="small" x="72" y="171">生态闭环设计 v1.0 · 2026-12-29 · 机制设计稿；首个试点 COMMUNIA ONE 尚未签约，无已发生交付</text>
+<path class="line" d="M800 208V239" />
+<rect class="box" x="70" y="240" width="1460" height="96" />
+<text class="section" x="100" y="282">起点：真实需求与分配问题</text>
+<text class="body" x="100" y="318">饥饿、贫困与资源分配　·　基本生活物资　·　未满足的需求必须被记录，不得只统计已发放数量</text>
+<path class="line" d="M800 336V371" />
+<rect class="box" x="70" y="373" width="1460" height="96" />
+<text class="label" x="100" y="415">00　需求汇总与生产计划</text>
+<text class="body" x="100" y="451">把需求变成可执行的订单与任务　·　先落实预算、产能和备用方案　·　承诺之前先锁定资源</text>
+<path class="line" d="M800 469V500" />
+<rect class="box" x="70" y="502" width="1460" height="192" />
+<text class="label" x="100" y="544">01　共同生产资料：谁参与共建</text>
+<text class="body" x="100" y="580">算力 · 电力 · 土地 · 工厂 · 设备 · 技术 · 资金 · 知识　｜　贡献记录不等于治理票权，治理为一人一票</text>
+<rect class="chipbox" x="100" y="600" width="226" height="52" />
+<text class="chip" x="213" y="633" text-anchor="middle">个人</text>
+<rect class="chipbox" x="338" y="600" width="226" height="52" />
+<text class="chip" x="451" y="633" text-anchor="middle">社区与场地</text>
+<rect class="chipbox" x="576" y="600" width="226" height="52" />
+<text class="chip" x="689" y="633" text-anchor="middle">生产者与农场</text>
+<rect class="chipbox" x="814" y="600" width="226" height="52" />
+<text class="chip" x="927" y="633" text-anchor="middle">商家与供餐方</text>
+<rect class="chipbox" x="1052" y="600" width="226" height="52" />
+<text class="chip" x="1165" y="633" text-anchor="middle">技术贡献者</text>
+<rect class="chipbox" x="1290" y="600" width="226" height="52" />
+<text class="chip" x="1403" y="633" text-anchor="middle">公共支持者</text>
+<text class="small" x="100" y="681">任何人都可同时是贡献者与领取者；没有贡献能力的人仍可按需获得保障</text>
+<path class="line" d="M800 694V725" />
+<rect class="box" x="70" y="727" width="1460" height="113" />
+<text class="label" x="100" y="765">02　AI 提建议，人做决定｜生产不自动发生</text>
+<text class="body" x="100" y="801">预测需求 → 比较方案与成本 → 匹配任务与资源 → 人工确认与执行</text>
+<text class="body" x="100" y="832">每项任务都有责任方和验收标准　·　AI 失误不影响合格贡献的约定回报</text>
+<path class="line" d="M800 840V871" />
+<rect class="amber" x="70" y="873" width="1460" height="113" />
+<text class="label" x="100" y="911">03　实际产出与逐笔核算｜现金、实物与估算分开记</text>
+<text class="body" x="100" y="947">实物与库存 · 实付与估算 · 免费与补贴 · 贡献与验收</text>
+<text class="body" x="100" y="978">先覆盖完整成本、兑现已承诺义务；结余才进入下一步分配</text>
+<path class="line" d="M410 986V1015H280V1018" />
+<path class="line" d="M1190 986V1015H1320V1018" />
+<rect class="green" x="70" y="1019" width="680" height="160" />
+<text class="head" x="100" y="1061">04A　按需保障：按需要获得</text>
+<text class="body" x="100" y="1099">基础餐食与基本生活物资</text>
+<text class="body" x="100" y="1130">不要求注册、劳动、消费或证明困难</text>
+<text class="small" x="100" y="1161">供给不足时如实记录未满足的需求</text>
+<rect class="green" x="850" y="1019" width="680" height="160" />
+<text class="head" x="880" y="1061">04B　贡献回报：按约兑现</text>
+<text class="body" x="880" y="1099">开工前锁定交付物、验收标准与回报</text>
+<text class="body" x="880" y="1130">合格贡献按约兑现，与商家盈亏无关</text>
+<text class="small" x="880" y="1161">无代币、无分红、无法定工资替代</text>
+<path class="line" d="M410 1179V1225H790V1243" />
+<path class="line" d="M1190 1179V1225H810V1243" />
+<rect class="box" x="70" y="1247" width="1460" height="110" />
+<text class="label" x="100" y="1285">05　结余按事前公开的规则分配（比例为讨论稿，待成员审议）</text>
+<text class="body" x="100" y="1321">履约优先 → 扩大再生产 40% · 新增按需保障 30% · 研发与新任务 15% · 风险准备 10% · 教育与治理 5%</text>
+<path class="line" d="M800 1357V1385" />
+<rect class="box" x="70" y="1387" width="1460" height="110" />
+<text class="label" x="100" y="1425">06　扩大再生产与经营收入</text>
+<text class="body" x="100" y="1461">新增设备、产能与开源工具　·　服务订单与联合采购形成可重复收入　·　回流 01 生产资料</text>
+<path class="line" d="M800 1497V1524" />
+<rect class="box" x="70" y="1526" width="1460" height="96" />
+<text class="label" x="100" y="1568">治理与存证贯穿全程</text>
+<text class="body" x="100" y="1604">在籍自然人一人一票 · 贡献 / 验收 / 复核分离 · 只对获准公开的脱敏汇总存证 · 时间戳证明文件存在，不证明履约</text>
+<path class="loop" d="M1530 1442H1562V600H1536" />
+<text class="small" transform="rotate(-90 1586 1010)" x="1586" y="1010" text-anchor="middle">再生产循环</text>
+<text class="small" x="72" y="1670">三条循环必须同时成立：生产循环（需求 → 生产 → 消费）· 经济循环（收入 → 成本 → 再投入）· 社会循环（产出 → 生活改善 → 更多人共建）</text>
+<text class="small" x="72" y="1706">首个试点：COMMUNIA ONE · 每周一顿开放餐（拟）　·　实线为已设计的机制，虚线与未签约部分尚未发生</text>
+</svg>

@@ -18,6 +18,14 @@ This is a long-term design, not a claim that we have solved scarcity or built a 
 
 *This animation explains a proposed mechanism; it is not a feature walkthrough. The current prototype handles a single meal task, fulfillment and cost records. Scaled production and a needs-based allocation network remain unbuilt.*
 
+## Ecosystem loop
+
+![COMMUNIA ecosystem loop flow chart: real needs feed a demand plan and shared productive resources; AI proposes and people decide; output is itemized; distribution splits into needs-based provision and contribution rewards; surplus follows pre-agreed rules into reproduction; income and surplus flow back to productive resources. A design draft; the pilot is not yet contracted.](docs/media/commons-loop.en.png)
+
+[Editable loop diagram (SVG)](docs/media/commons-loop.en.svg)
+
+*The loop only holds when three cycles hold together: production (needs → production → consumption), economy (income → costs → reinvestment) and society (output → better lives → more builders). The proposed first pilot, COMMUNIA ONE (one free meal a week), is not yet contracted, and the surplus shares shown are a draft pending review.*
+
 ## The allocation mechanism
 
 1. **Map essential needs and productive resources.** People, farms, kitchens, suppliers, equipment, energy, knowledge and labor enter through voluntary, verified agreements.

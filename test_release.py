@@ -37,6 +37,7 @@ class Distribution(unittest.TestCase):
                 self.assertIn("[English](README.md)", chinese)
                 for page, lang, other in ((english, "en", "zh-CN"), (chinese, "zh-CN", "en")):
                     for stem, ext in (("commons-distribution", "png"), ("commons-distribution", "svg"),
+                                      ("commons-loop", "png"), ("commons-loop", "svg"),
                                       ("distribution-system", "gif"), ("distribution-system", "mp4")):
                         asset = f"docs/media/{stem}.{lang}.{ext}"
                         self.assertIn(asset, names)

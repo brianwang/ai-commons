@@ -14,6 +14,8 @@ docs/media/distribution-system.en.gif docs/media/distribution-system.en.mp4
 docs/media/distribution-system.zh-CN.gif docs/media/distribution-system.zh-CN.mp4
 docs/media/commons-distribution.en.png docs/media/commons-distribution.en.svg
 docs/media/commons-distribution.zh-CN.png docs/media/commons-distribution.zh-CN.svg
+docs/media/commons-loop.en.png docs/media/commons-loop.en.svg
+docs/media/commons-loop.zh-CN.png docs/media/commons-loop.zh-CN.svg
 """.split()
 
 
