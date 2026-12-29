@@ -9,6 +9,7 @@ PUBLIC = """.gitignore LICENSE README.md README.zh-CN.md CHARTER.md CHARTER.md.o
 app.py inference.py schema.sql requirements.txt release.py test_app.py test_release.py
 commons_verify.py test_commons_verify.py docs/commons-verify.md
 docs/community-rules.md docs/ecosystem.md
+docs/community-rules.en.md docs/ecosystem.en.md
 static/style.css templates/index.html templates/ledger.html docs/agreements.md docs/outreach.md
 docs/operations.md docs/media/one-meal.gif docs/media/one-meal.mp4
 docs/media/distribution-system.en.gif docs/media/distribution-system.en.mp4
